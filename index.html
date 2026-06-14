@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Notes App</title>
+</head>
+<body>
+
+    
+    <h2>Inscription</h2>
+    <input id="register-name" type="text" placeholder="Nom">
+    <input id="register-mail" type="text" placeholder="Mail">
+    <input id="register-password" type="password" placeholder="Mot de passe">
+    <button id="register-btn">S'inscrire</button>
+    <p id="register-message"></p>
+
+    
+    <h2>Connexion</h2>
+    <input id="login-mail" type="text" placeholder="Mail">
+    <input id="login-password" type="password" placeholder="Mot de passe">
+    <button id="login-btn">Se connecter</button>
+    <p id="login-message"></p>
+
+   
+    <div id="notes-section" style="display:none">
+        <h2>Mes notes</h2>
+        <ul id="notes-list"></ul>
+
+        <h2>Ajouter une note</h2>
+        <input id="note-title" type="text" placeholder="Titre">
+        <input id="note-content" type="text" placeholder="Contenu">
+        <button id="note-btn">Ajouter</button>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
